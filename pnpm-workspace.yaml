@@ -2,3 +2,6 @@ allowBuilds:
   '@parcel/watcher': false
   esbuild: true
   vue-demi: true
+minimumReleaseAgeExclude:
+  - '@vue/language-core@3.4.2'
+  - vue-tsc@3.4.2
